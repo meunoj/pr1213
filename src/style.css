@@ -12,10 +12,11 @@ body{
 }
 
 main{
-  width:700px;
+  min-width: 0;
   flex: 1;
 }
 
 aside{
+  display:flex;
   width:300px;
 }
