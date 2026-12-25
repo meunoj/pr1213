@@ -32,6 +32,10 @@ aside{
   align-items: flex-start;
 }
 
+.submit{
+  color:black;
+}
+
 *{
   color:white;
 }
