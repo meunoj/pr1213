@@ -10,6 +10,7 @@ header{
 .cont{
   background-color:#2A557D;
   background-size: cover;
+  padding:10px;
 }
 
 .image{
@@ -24,11 +25,6 @@ main{
 aside{
   display:flex;
   width:300px;
-  padding:20px;
-}
-
-.submit{
-  color:black;
 }
 
 .vse{
