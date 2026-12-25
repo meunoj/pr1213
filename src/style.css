@@ -1,9 +1,12 @@
 body{
-  background-color: #2F354F
+  background-color: #2A2B7D;
 }
 
+header{
+  background-color: #7D2A2B;
+
 .cont{
-  background-color:#5A7394;
+  background-color:#2A557D;
   background-size: cover;
 }
 
