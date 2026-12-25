@@ -23,4 +23,5 @@ aside{
 
 .vse{
   display:flex;
+  align-items: flex-start;
 }
