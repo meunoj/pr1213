@@ -24,6 +24,11 @@ main{
 aside{
   display:flex;
   width:300px;
+  padding:20px;
+}
+
+.submit{
+  color:black;
 }
 
 .vse{
