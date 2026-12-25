@@ -13,6 +13,7 @@ body{
 
 main{
   width:700px;
+  flex: 1;
 }
 
 aside{
