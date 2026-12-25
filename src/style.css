@@ -10,3 +10,11 @@ body{
 .image{
   margin: 10px ;
 }
+
+main{
+  width:70%;
+}
+
+aside{
+  width:30%;
+}
