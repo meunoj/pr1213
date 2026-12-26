@@ -1,10 +1,36 @@
 body{
   background-color: #2A2B7D;
+  margin: 0;
+  line-height: 1.6;
 }
 
 header{
   background-color: #7D2A2B;
   padding:10px;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+header ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+header a {
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 6px;
 }
 
 .cont{
@@ -15,12 +41,20 @@ header{
 }
 
 .image{
-  margin: 10px ;
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 20px 0;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
 }
 
 main{
   min-width: 0;
   flex: 1;
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 30px;
 }
 
 aside{
@@ -37,6 +71,11 @@ aside{
   color:black;
 }
 
+.cont li {
+  margin-bottom: 12px;
+}
+
 *{
   color:white;
+  box-sizing: border-box;
 }
