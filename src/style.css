@@ -5,13 +5,13 @@ body{
 }
 
 header{
-  background-color: #7D2A2B;
+  background-color: #590A24;
   padding:10px;
   padding: 15px 40px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 4px 12px black;
 }
 
 header h1 {
@@ -44,7 +44,6 @@ header a {
   display: block;
   max-width: 100%;
   margin: 20px 0;
-  border-radius: 4px;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
   width: 100%;
   height: 300px; 
