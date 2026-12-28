@@ -45,6 +45,17 @@ header a {
   list-style:none;
 }
 
+.cont_n{
+  display: flex;
+  flex-direction: column;
+  background-color:#2A557D;
+  background-size: cover;
+  padding:10px;
+  list-style:none;
+  height: 100vh;
+  margin-top: auto;
+}
+
 .image{
   display: block;
   max-width: 100%;
