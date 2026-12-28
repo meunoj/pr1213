@@ -75,6 +75,7 @@ main div{
 aside{
   display:flex;
   width:300px;
+  min-height: 100vh;
 }
 
 .vse{
