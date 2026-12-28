@@ -107,6 +107,11 @@ main div{
   box-sizing: border-box;
 }
 
+.forma{
+  border:2p solid white;
+  background-color:#00376B;
+}
+
 form p {
   margin-bottom: 16px;
 }
