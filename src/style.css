@@ -107,10 +107,6 @@ main div{
   box-sizing: border-box;
 }
 
-form{
-  border: 2px solid white;
-}
-
 form p {
   margin-bottom: 16px;
 }
